@@ -1,5 +1,7 @@
 # Projet 3 — Petite application de gestion de stock avec fichiers
 
+> 📸 **Version illustrée :** toutes les captures d'écran de ce TP sont visibles sur [HackMD](https://hackmd.io/X63IP6upRBmWo2RzA3QKBA).
+
 **Cours :** Algorithmique orientée C# — Concevoir et implémenter des applications
 **Classe :** E1A
 **Auteur :** Rrudhani Deaa
@@ -63,11 +65,11 @@ code .
 - `-n Projet3-GestionStock` donne le nom du projet et du dossier.
 - `code .` ouvre le dossier dans VS Code.
 
-![Capture d'écran 2026-12-01 133654](https://hackmd.io/_uploads/H1pHXUayQx.png)
+📷 *Capture d'écran : voir la [version illustrée sur HackMD](https://hackmd.io/X63IP6upRBmWo2RzA3QKBA)*
 
 Le projet s'ouvre ensuite dans VS Code :
 
-![Capture d'écran 2026-12-01 133704](https://hackmd.io/_uploads/S1pS7Uakml.png)
+📷 *Capture d'écran : voir la [version illustrée sur HackMD](https://hackmd.io/X63IP6upRBmWo2RzA3QKBA)*
 
 ---
 
@@ -140,9 +142,8 @@ public class Produit
 
 **Fichier :** `Stock.cs`
 
-![Capture d'écran 2026-12-01 134004](https://hackmd.io/_uploads/HylDNmU6JQx.png)
+📷 *Capture d'écran : voir la [version illustrée sur HackMD](https://hackmd.io/X63IP6upRBmWo2RzA3QKBA)*
 
-![Capture d'écran 2026-12-01 134118](https://hackmd.io/_uploads/HJPE7U6yXx.png)
 
 ```csharp
 using System.Text.Encodings.Web;
@@ -501,7 +502,7 @@ dotnet build
 
 La compilation réussit sans erreur.
 
-![Capture d'écran 2026-12-01 134725](https://hackmd.io/_uploads/BkP4XLaJme.png)
+📷 *Capture d'écran : voir la [version illustrée sur HackMD](https://hackmd.io/X63IP6upRBmWo2RzA3QKBA)*
 
 ---
 
@@ -519,11 +520,11 @@ Au premier lancement, le fichier `stock.json` n'existe pas encore. Le programme 
 
 Test supplémentaire : le choix 4 (sortie de stock) sur un stock vide affiche « Le stock est vide. » sans planter.
 
-![Capture d'écran 2026-12-01 134932](https://hackmd.io/_uploads/BkvVmL6Jmg.png)
+📷 *Capture d'écran : voir la [version illustrée sur HackMD](https://hackmd.io/X63IP6upRBmWo2RzA3QKBA)*
 
 Au lancement suivant, le fichier existe mais contient une liste vide. Le programme affiche directement « 0 produit(s) chargé(s) », sans le message « Aucun fichier », et le choix 1 confirme que le stock est vide.
 
-![Capture d'écran 2026-12-01 135141](https://hackmd.io/_uploads/BJPNQITk7x.png)
+📷 *Capture d'écran : voir la [version illustrée sur HackMD](https://hackmd.io/X63IP6upRBmWo2RzA3QKBA)*
 
 ### 9.2 Ajout de produits (Create)
 
@@ -538,31 +539,30 @@ Trois produits ajoutés avec le choix 2 :
 - Chaque produit reçoit **automatiquement** son Id.
 - Pendant les saisies, un nom de produit tapé par erreur à la place du choix du menu (« Clé USB 112 Go ») a été refusé avec « Choix invalide » : le programme a simplement réaffiché le menu.
 
-![Capture d'écran 2026-12-01 135413](https://hackmd.io/_uploads/ByvNmU6J7e.png)
+📷 *Capture d'écran : voir la [version illustrée sur HackMD](https://hackmd.io/X63IP6upRBmWo2RzA3QKBA)*
 
 Affichage du stock avec le choix 1 :
 
-![Capture d'écran 2026-12-01 135425](https://hackmd.io/_uploads/Byg8EQUpkXx.png)
+📷 *Capture d'écran : voir la [version illustrée sur HackMD](https://hackmd.io/X63IP6upRBmWo2RzA3QKBA)*
 
 ### 9.3 Mises à jour (Update)
 
 **Sortie de stock :** 5 Cahiers A4 retirés (30 → 25).
 
-![Capture d'écran 2026-12-01 135509](https://hackmd.io/_uploads/HyWLN7Lpk7e.png)
+📷 *Capture d'écran : voir la [version illustrée sur HackMD](https://hackmd.io/X63IP6upRBmWo2RzA3QKBA)*
 
 **Entrée de stock :** 20 Stylos bleus reçus (50 → 70).
 
-![Capture d'écran 2026-12-01 135558](https://hackmd.io/_uploads/S1g8NmUpy7g.png)
+📷 *Capture d'écran : voir la [version illustrée sur HackMD](https://hackmd.io/X63IP6upRBmWo2RzA3QKBA)*
 
 **Modification du prix :** la Clé USB 64 Go passe de 22,90 à 20,00 CHF.
 
-![Capture d'écran 2026-12-01 135626](https://hackmd.io/_uploads/BybIE7I6yXl.png)
+📷 *Capture d'écran : voir la [version illustrée sur HackMD](https://hackmd.io/X63IP6upRBmWo2RzA3QKBA)*
 
 **Sorties de Clés USB :** retrait de 4 puis de 2 (10 → 6 → 4).
 
-![Capture d'écran 2026-12-01 135715](https://hackmd.io/_uploads/r1e8VmU6yQl.png)
+📷 *Capture d'écran : voir la [version illustrée sur HackMD](https://hackmd.io/X63IP6upRBmWo2RzA3QKBA)*
 
-![Capture d'écran 2026-12-01 135811](https://hackmd.io/_uploads/Hyl84X8Tk7g.png)
 
 Quand il reste moins de 5 Clés USB, l'alerte « <- stock bas » apparaît dans le tableau (visible sur les captures de la partie 9.4).
 
@@ -581,19 +581,19 @@ Tous les cas d'erreur sont gérés : le programme affiche un message clair et ne
 
 **Retirer plus que le stock** (l'alerte « stock bas » est aussi visible) :
 
-![Capture d'écran 2026-12-01 135928](https://hackmd.io/_uploads/B1lIEQLTJXe.png)
+📷 *Capture d'écran : voir la [version illustrée sur HackMD](https://hackmd.io/X63IP6upRBmWo2RzA3QKBA)*
 
 **Id inexistant :**
 
-![Capture d'écran 2026-12-01 140000](https://hackmd.io/_uploads/BJLVX8pkXl.png)
+📷 *Capture d'écran : voir la [version illustrée sur HackMD](https://hackmd.io/X63IP6upRBmWo2RzA3QKBA)*
 
 **Texte au lieu d'un nombre :**
 
-![Capture d'écran 2026-12-01 140024](https://hackmd.io/_uploads/HJgLE78akXx.png)
+📷 *Capture d'écran : voir la [version illustrée sur HackMD](https://hackmd.io/X63IP6upRBmWo2RzA3QKBA)*
 
 **Choix invalide au menu :**
 
-![Capture d'écran 2026-12-01 140058](https://hackmd.io/_uploads/B1lIEmL6JQx.png)
+📷 *Capture d'écran : voir la [version illustrée sur HackMD](https://hackmd.io/X63IP6upRBmWo2RzA3QKBA)*
 
 ---
 
@@ -603,7 +603,7 @@ Tous les cas d'erreur sont gérés : le programme affiche un message clair et ne
 
 Après les tests, le fichier `stock.json` est apparu à la racine du projet, visible dans l'Explorateur de VS Code :
 
-![Capture d'écran 2026-12-01 140228](https://hackmd.io/_uploads/B1LEXUayXg.png)
+📷 *Capture d'écran : voir la [version illustrée sur HackMD](https://hackmd.io/X63IP6upRBmWo2RzA3QKBA)*
 
 Contenu du fichier :
 
@@ -677,15 +677,14 @@ Contenu du fichier :
 | 2 | Cahier A4 | 25 | 3,50 |
 | 3 | Clé USB 64 Go | 4 | 20,00 |
 
-![Capture d'écran 2026-12-01 140117](https://hackmd.io/_uploads/BJU4XUp1Xg.png)
+📷 *Capture d'écran : voir la [version illustrée sur HackMD](https://hackmd.io/X63IP6upRBmWo2RzA3QKBA)*
 
-![Capture d'écran 2026-12-01 140323](https://hackmd.io/_uploads/SJIEmITyXl.png)
 
 ### 11.2 Après redémarrage
 
 Le programme est relancé avec `dotnet run` **le lendemain**, le 2 décembre. Il affiche « **3 produit(s) chargé(s) depuis stock.json.** », et le stock est **identique** à celui de la veille : 69 Stylos bleus, 25 Cahiers A4 et 4 Clés USB 64 Go à 20,00 CHF, avec l'alerte « stock bas ».
 
-![Capture d'écran 2026-12-02 091041](https://hackmd.io/_uploads/BJIV7UTJQe.png)
+📷 *Capture d'écran : voir la [version illustrée sur HackMD](https://hackmd.io/X63IP6upRBmWo2RzA3QKBA)*
 
 ✅ Les données ont bien été sauvegardées dans le fichier et rechargées au démarrage, même après l'arrêt du PC.
 
@@ -693,15 +692,15 @@ Le programme est relancé avec `dotnet run` **le lendemain**, le 2 décembre. Il
 
 1. **Suppression** du Cahier A4 (Id 2) avec le choix 6 et la confirmation `o`. Le programme affiche « Produit supprimé. » puis sauvegarde le fichier. Le choix 1 montre qu'il ne reste que le Stylo bleu et la Clé USB.
 
-![Capture d'écran 2026-12-02 091057](https://hackmd.io/_uploads/HJU478T17l.png)
+📷 *Capture d'écran : voir la [version illustrée sur HackMD](https://hackmd.io/X63IP6upRBmWo2RzA3QKBA)*
 
 2. **Ajout** d'un nouveau « Cahier A4 » (30 en stock, prix saisi `3,5`). Il reçoit l'**Id 4**, et non l'Id 2 ou 3 : les Id ne sont jamais réutilisés, même après une suppression.
 
-![Capture d'écran 2026-12-02 091119](https://hackmd.io/_uploads/By8E7La1me.png)
+📷 *Capture d'écran : voir la [version illustrée sur HackMD](https://hackmd.io/X63IP6upRBmWo2RzA3QKBA)*
 
 3. **Affichage final** (choix 1) : les produits ont les Id 1, 3 et 4.
 
-![Capture d'écran 2026-12-02 091142](https://hackmd.io/_uploads/S18Vm8pkXe.png)
+📷 *Capture d'écran : voir la [version illustrée sur HackMD](https://hackmd.io/X63IP6upRBmWo2RzA3QKBA)*
 
 ---
 
@@ -711,7 +710,7 @@ Le programme est relancé avec `dotnet run` **le lendemain**, le 2 décembre. Il
 
 Au premier `dotnet run`, le programme affichait seulement « Hello, World! » au lieu du menu.
 
-![Capture d'écran 2026-12-01 134804](https://hackmd.io/_uploads/HywEXIayQe.png)
+📷 *Capture d'écran : voir la [version illustrée sur HackMD](https://hackmd.io/X63IP6upRBmWo2RzA3QKBA)*
 
 **Cause :** `Program.cs` contenait encore le code généré par `dotnet new console`. Le code du menu n'y avait pas été collé, ou le fichier n'était pas enregistré. La compilation réussissait quand même, car le code de départ est valide.
 
@@ -723,9 +722,8 @@ Au premier `dotnet run`, le programme affichait seulement « Hello, World! » au
 
 J'ai essayé de vérifier `Stock.cs` sur dotnetfiddle.net : de nombreuses erreurs s'affichaient (`File`, `List`, `Console` inconnus).
 
-![Capture d'écran 2026-12-01 134407](https://hackmd.io/_uploads/HyvEXLTJXl.png)
+📷 *Capture d'écran : voir la [version illustrée sur HackMD](https://hackmd.io/X63IP6upRBmWo2RzA3QKBA)*
 
-![Capture d'écran 2026-12-01 134516](https://hackmd.io/_uploads/HyPN78p1Xl.png)
 
 **Cause :**
 - dotnetfiddle n'ajoute pas les `using` automatiques d'un projet .NET ;
@@ -747,6 +745,7 @@ J'ai essayé de vérifier `Stock.cs` sur dotnetfiddle.net : de nombreuses erreur
   - `Stock` gère la liste et le fichier ;
   - `Program` gère le dialogue avec l'utilisateur.
 
+
 ---
 
-*Documentation rédigée par Deaa Rrudhani — Geneva Institute of Technology, classe E1A.* ↩️ [Retour au sommaire du dépôt](./README.md)
+*Documentation rédigée par Deaa Rrudhani — Geneva Institute of Technology, classe E1A.* · 📸 [Version illustrée](https://hackmd.io/X63IP6upRBmWo2RzA3QKBA) · ↩️ [Sommaire du dépôt](./README.md)

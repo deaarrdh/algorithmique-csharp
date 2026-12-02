@@ -11,13 +11,13 @@ Conception et implémentation d'applications console en C# / .NET : programmatio
 
 ## 📂 Projets
 
-| Projet | Description |
-|---|---|
-| [Projet 1 — Application de gestion d'une bibliothèque (console)](./01-projet-1-gestion-bibliotheque.md) | Application console de gestion d'une bibliothèque (classes Livre, Membre, Emprunt). |
-| [Projet 2 — Algorithme de tri et de recherche appliqué à un jeu de données](./02-projet-2-tri-et-recherche.md) | Tri à bulles et recherches (linéaire, dichotomique) comparés à Array.Sort et List.Find. |
-| [Projet 3 — Petite application de gestion de stock avec fichiers](./03-projet-3-gestion-stock-fichiers.md) | Gestion de stock (CRUD) avec sauvegarde et chargement automatiques en JSON. |
+| Projet | Description | Captures |
+|---|---|---|
+| [Projet 1 — Application de gestion d'une bibliothèque (console)](./01-projet-1-gestion-bibliotheque.md) | Application console de gestion d'une bibliothèque (classes Livre, Membre, Emprunt). | [📸 voir](https://hackmd.io/Y1fV8B1eRzepCpLVuwPqUw) |
+| [Projet 2 — Algorithme de tri et de recherche appliqué à un jeu de données](./02-projet-2-tri-et-recherche.md) | Tri à bulles et recherches (linéaire, dichotomique) comparés à Array.Sort et List.Find. | [📸 voir](https://hackmd.io/lRXrknBBRoamcq6fpjhvzQ) |
+| [Projet 3 — Petite application de gestion de stock avec fichiers](./03-projet-3-gestion-stock-fichiers.md) | Gestion de stock (CRUD) avec sauvegarde et chargement automatiques en JSON. | [📸 voir](https://hackmd.io/X63IP6upRBmWo2RzA3QKBA) |
 
-Chaque document détaille le contexte, les étapes réalisées, les commandes ou le code utilisés, les captures d'écran et les problèmes rencontrés.
+Chaque document détaille le contexte, les étapes réalisées, les commandes ou le code utilisés et les problèmes rencontrés. Les captures d'écran sont visibles dans la **version illustrée** (HackMD) de chaque TP.
 
 ---
 

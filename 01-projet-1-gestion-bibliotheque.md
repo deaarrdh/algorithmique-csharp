@@ -1,5 +1,7 @@
 # Projet 1 — Application de gestion d'une bibliothèque (console)
 
+> 📸 **Version illustrée :** toutes les captures d'écran de ce TP sont visibles sur [HackMD](https://hackmd.io/Y1fV8B1eRzepCpLVuwPqUw).
+
 **Cours :** Algorithmique orientée C# — Concevoir et implémenter des applications
 **Classe :** E1A — **Niveau :** Débutant — **Durée :** 1 semaine (PPE)
 **Auteur :** Rrudhani Deaa
@@ -59,7 +61,7 @@ Projet1-Bibliotheque/
 
 Si demain on veut une interface graphique, on garde `Modeles` et `GestionBibliotheque` et on remplace seulement `Program.cs`.
 
-![01_structure_projet](https://hackmd.io/_uploads/ryPgVZoJ7g.png)
+📷 *Capture d'écran : voir la [version illustrée sur HackMD](https://hackmd.io/Y1fV8B1eRzepCpLVuwPqUw)*
 
 ### Fichier du projet : `Bibliotheque.csproj`
 
@@ -86,7 +88,7 @@ Si demain on veut une interface graphique, on garde `Modeles` et `GestionBibliot
 
 ## 3. Modélisation — Diagramme de classes
 
-![20_diagramme_classes](https://hackmd.io/_uploads/B1Fe4-s17e.png)
+📷 *Capture d'écran : voir la [version illustrée sur HackMD](https://hackmd.io/Y1fV8B1eRzepCpLVuwPqUw)*
 
 Version texte (Mermaid, HackMD l'affiche directement) :
 
@@ -167,7 +169,7 @@ classDiagram
 
 ### 4.1 `Modeles/Livre.cs`
 
-![18_code_Livre](https://hackmd.io/_uploads/S1PgVZsyQg.png)
+📷 *Capture d'écran : voir la [version illustrée sur HackMD](https://hackmd.io/Y1fV8B1eRzepCpLVuwPqUw)*
 
 ```csharp
 namespace Bibliotheque.Modeles
@@ -248,7 +250,7 @@ namespace Bibliotheque.Modeles
 
 ### 4.3 `Modeles/Emprunt.cs`
 
-![19_code_Emprunt](https://hackmd.io/_uploads/Sk8eVWi1Qx.png)
+📷 *Capture d'écran : voir la [version illustrée sur HackMD](https://hackmd.io/Y1fV8B1eRzepCpLVuwPqUw)*
 
 ```csharp
 using System;
@@ -308,9 +310,8 @@ namespace Bibliotheque.Modeles
 
 ### 5.1 `GestionBibliotheque.cs` (ajout, emprunt, retour, erreurs)
 
-![16_code_GestionBibliotheque_ajout](https://hackmd.io/_uploads/HyuxNZiJ7x.png)
+📷 *Capture d'écran : voir la [version illustrée sur HackMD](https://hackmd.io/Y1fV8B1eRzepCpLVuwPqUw)*
 
-![17_code_GestionBibliotheque_emprunt_retour](https://hackmd.io/_uploads/rytgN-jkQe.png)
 
 ```csharp
 using System.Collections.Generic;
@@ -493,9 +494,8 @@ namespace Bibliotheque
 
 ### 5.2 `Program.cs` (menu console et saisies)
 
-![14_code_Program_menu](https://hackmd.io/_uploads/S1YxNZi1Ql.png)
+📷 *Capture d'écran : voir la [version illustrée sur HackMD](https://hackmd.io/Y1fV8B1eRzepCpLVuwPqUw)*
 
-![15_code_Program_saisies](https://hackmd.io/_uploads/Sk_lVZoJXg.png)
 
 ```csharp
 using System;
@@ -731,7 +731,7 @@ dotnet build
 
 Résultat : **Générer a réussi**, 0 avertissement, 0 erreur.
 
-![02_compilation](https://hackmd.io/_uploads/By7x4-j1Qe.png)
+📷 *Capture d'écran : voir la [version illustrée sur HackMD](https://hackmd.io/Y1fV8B1eRzepCpLVuwPqUw)*
 
 ### 6.2 Méthode de test
 
@@ -785,35 +785,33 @@ timeout /t 3 > nul
 ### 6.4 Captures des tests
 
 **T01 — Ajout d'un livre puis liste**
-![03_T01_ajout_et_liste](https://hackmd.io/_uploads/H1te4Zj17x.png)
+📷 *Capture d'écran : voir la [version illustrée sur HackMD](https://hackmd.io/Y1fV8B1eRzepCpLVuwPqUw)*
 
 **T02 — Titre vide (erreur)**
-![04_T02_titre_vide](https://hackmd.io/_uploads/SywxEbskQe.png)
+📷 *Capture d'écran : voir la [version illustrée sur HackMD](https://hackmd.io/Y1fV8B1eRzepCpLVuwPqUw)*
 
 **T03 — Emprunt d'un livre disponible**
-![05_T03_emprunt_ok](https://hackmd.io/_uploads/S1gteVbi17l.png)
+📷 *Capture d'écran : voir la [version illustrée sur HackMD](https://hackmd.io/Y1fV8B1eRzepCpLVuwPqUw)*
 
 **T04 — Livre déjà emprunté (erreur)**
-![06_T04_livre_deja_emprunte](https://hackmd.io/_uploads/SydgVbo17e.png)
+📷 *Capture d'écran : voir la [version illustrée sur HackMD](https://hackmd.io/Y1fV8B1eRzepCpLVuwPqUw)*
 
 **T05 — Retour d'un livre emprunté** (2 captures)
-![07_T05_retour_ok_partie1](https://hackmd.io/_uploads/Hkdg4Ws1Qg.png)
+📷 *Capture d'écran : voir la [version illustrée sur HackMD](https://hackmd.io/Y1fV8B1eRzepCpLVuwPqUw)*
 
-![08_T05_retour_ok_partie2](https://hackmd.io/_uploads/B1lPgV-s17e.png)
 
 **T06 — Retour d'un livre non emprunté (erreur)**
-![09_T06_retour_non_emprunte](https://hackmd.io/_uploads/B1UgEWi1Qg.png)
+📷 *Capture d'écran : voir la [version illustrée sur HackMD](https://hackmd.io/Y1fV8B1eRzepCpLVuwPqUw)*
 
 **T07 — Identifiants inexistants (erreur)**
-![10_T07_id_inexistants](https://hackmd.io/_uploads/Byrx4Zik7x.png)
+📷 *Capture d'écran : voir la [version illustrée sur HackMD](https://hackmd.io/Y1fV8B1eRzepCpLVuwPqUw)*
 
 **T08 — Saisies invalides**
-![11_T08_saisies_invalides](https://hackmd.io/_uploads/SyOxNZi17l.png)
+📷 *Capture d'écran : voir la [version illustrée sur HackMD](https://hackmd.io/Y1fV8B1eRzepCpLVuwPqUw)*
 
 **T09 — Scénario complet** (2 captures)
-![12_T09_scenario_complet_partie1](https://hackmd.io/_uploads/SkgOxVWo1ml.png)
+📷 *Capture d'écran : voir la [version illustrée sur HackMD](https://hackmd.io/Y1fV8B1eRzepCpLVuwPqUw)*
 
-![13_T09_scenario_complet_partie2](https://hackmd.io/_uploads/rkdxN-iJme.png)
 
 ---
 
@@ -850,6 +848,7 @@ L'application répond à la consigne :
 
 Ce projet m'a permis de séparer les **données** (modèles), les **règles** (gestion) et l'**affichage** (console), et de vérifier chaque cas d'erreur avec un jeu de tests.
 
+
 ---
 
-*Documentation rédigée par Deaa Rrudhani — Geneva Institute of Technology, classe E1A.* ↩️ [Retour au sommaire du dépôt](./README.md)
+*Documentation rédigée par Deaa Rrudhani — Geneva Institute of Technology, classe E1A.* · 📸 [Version illustrée](https://hackmd.io/Y1fV8B1eRzepCpLVuwPqUw) · ↩️ [Sommaire du dépôt](./README.md)

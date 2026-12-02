@@ -1,5 +1,7 @@
 # Projet 2 — Algorithme de tri et de recherche appliqué à un jeu de données
 
+> 📸 **Version illustrée :** toutes les captures d'écran de ce TP sont visibles sur [HackMD](https://hackmd.io/lRXrknBBRoamcq6fpjhvzQ).
+
 **Cours :** Algorithmique orientée C# — Concevoir et implémenter des applications
 **Classe :** E1A
 **Auteur :** Rrudhani Deaa
@@ -55,7 +57,7 @@ code .
 
 Le terminal confirme la création du projet avec les messages « Le modèle « Application console » a bien été créé » et « Restauration réussie ».
 
-![Capture d'écran 2026-12-01 122746](https://hackmd.io/_uploads/SkLqOEhyXe.png)
+📷 *Capture d'écran : voir la [version illustrée sur HackMD](https://hackmd.io/lRXrknBBRoamcq6fpjhvzQ)*
 
 
 ---
@@ -77,7 +79,7 @@ Projet2-TriRecherche\
 
 Tous les fichiers `.cs` du dossier font automatiquement partie du projet. `Program.cs` peut donc utiliser les classes des autres fichiers sans les « importer ».
 
-![Capture d'écran 2026-12-01 130135](https://hackmd.io/_uploads/rySq_Ehy7x.png)
+📷 *Capture d'écran : voir la [version illustrée sur HackMD](https://hackmd.io/lRXrknBBRoamcq6fpjhvzQ)*
 
 
 ---
@@ -86,7 +88,7 @@ Tous les fichiers `.cs` du dossier font automatiquement partie du projet. `Progr
 
 **Fichier :** `Client.cs`
 
-![Capture d'écran 2026-12-01 124322](https://hackmd.io/_uploads/Sy8cdE2y7l.png)
+📷 *Capture d'écran : voir la [version illustrée sur HackMD](https://hackmd.io/lRXrknBBRoamcq6fpjhvzQ)*
 
 
 ```csharp
@@ -118,7 +120,7 @@ public class Client
 
 **Fichier :** `GenerateurClients.cs`
 
-![Capture d'écran 2026-12-01 124328](https://hackmd.io/_uploads/ByUcdEh1ml.png)
+📷 *Capture d'écran : voir la [version illustrée sur HackMD](https://hackmd.io/lRXrknBBRoamcq6fpjhvzQ)*
 
 
 ```csharp
@@ -253,7 +255,7 @@ public static class Algorithmes
 
 ### 7.1 Tri à bulles
 
-![Capture d'écran 2026-12-01 124212](https://hackmd.io/_uploads/HyeLquN3kml.png)
+📷 *Capture d'écran : voir la [version illustrée sur HackMD](https://hackmd.io/lRXrknBBRoamcq6fpjhvzQ)*
 
 **Principe :**
 - On compare chaque case avec sa **voisine de droite**. Si elles sont dans le mauvais ordre, on les échange.
@@ -266,7 +268,7 @@ public static class Algorithmes
 
 ### 7.2 Recherche linéaire
 
-![Capture d'écran 2026-12-01 124236](https://hackmd.io/_uploads/HJl89_V3k7l.png)
+📷 *Capture d'écran : voir la [version illustrée sur HackMD](https://hackmd.io/lRXrknBBRoamcq6fpjhvzQ)*
 
 **Principe :**
 - On parcourt le tableau case par case, du début à la fin, jusqu'à trouver l'Id cherché.
@@ -277,7 +279,7 @@ public static class Algorithmes
 
 ### 7.3 Recherche dichotomique
 
-![Capture d'écran 2026-12-01 124256](https://hackmd.io/_uploads/ByeUquNh17g.png)
+📷 *Capture d'écran : voir la [version illustrée sur HackMD](https://hackmd.io/lRXrknBBRoamcq6fpjhvzQ)*
 
 **Principe :**
 - C'est le principe du dictionnaire : on regarde le **milieu** de la zone de recherche.
@@ -291,7 +293,7 @@ public static class Algorithmes
 
 ### 7.4 Vérification du tri
 
-![Capture d'écran 2026-12-01 124315](https://hackmd.io/_uploads/By85uE3yXx.png)
+📷 *Capture d'écran : voir la [version illustrée sur HackMD](https://hackmd.io/lRXrknBBRoamcq6fpjhvzQ)*
 
 La méthode `EstTrie` vérifie que chaque Id est plus petit que le suivant. Elle renvoie `True` si le tableau est bien trié. Elle prouve que le tri à bulles donne un résultat **correct**, pas seulement rapide.
 
@@ -301,9 +303,7 @@ La méthode `EstTrie` vérifie que chaque Id est plus petit que le suivant. Elle
 
 **Fichier :** `Program.cs`
 
-![Capture d'écran 2026-12-01 125801](https://hackmd.io/_uploads/rkg8q_Vn17g.png)
-
-![Capture d'écran 2026-12-01 125810](https://hackmd.io/_uploads/ryIcuNh1ml.png)
+📷 *Capture d'écran : voir la [version illustrée sur HackMD](https://hackmd.io/lRXrknBBRoamcq6fpjhvzQ)*
 
 
 ```csharp
@@ -427,7 +427,7 @@ dotnet run
 - Recherche linéaire et recherche dichotomique de l'Id 7 : les deux trouvent `#7 - Lefebvre (Thonon, 42 ans)`.
 - Recherche de l'Id 99 : « non trouvé ». Le cas d'erreur est bien géré.
 
-![Capture d'écran 2026-12-01 125646](https://hackmd.io/_uploads/BJxIq_V2JXx.png)
+📷 *Capture d'écran : voir la [version illustrée sur HackMD](https://hackmd.io/lRXrknBBRoamcq6fpjhvzQ)*
 
 
 ---
@@ -447,7 +447,7 @@ dotnet run -c Release
 - Recherches : temps **total pour 1 000 recherches**.
 - Pour chaque taille, le programme vérifie aussi que le tri à bulles est correct (`True` à chaque fois).
 
-![Capture d'écran 2026-12-01 125846](https://hackmd.io/_uploads/SJrqd4hyQl.png)
+📷 *Capture d'écran : voir la [version illustrée sur HackMD](https://hackmd.io/lRXrknBBRoamcq6fpjhvzQ)*
 
 
 ### 10.2 Tableau comparatif
@@ -518,7 +518,7 @@ Program.cs(14,49): error CS0117: 'Algorithmes' ne contient pas de définition po
 La build a échoué. Corrigez les erreurs de la build et réexécutez-la.
 ```
 
-![Capture d'écran 2026-12-01 125459](https://hackmd.io/_uploads/SkL9OE217x.png)
+📷 *Capture d'écran : voir la [version illustrée sur HackMD](https://hackmd.io/lRXrknBBRoamcq6fpjhvzQ)*
 
 
 **Cause :** `Program.cs` appelait la méthode `Algorithmes.EstTrie`, mais cette méthode n'était pas présente dans le fichier `Algorithmes.cs` au moment de la compilation.
@@ -534,12 +534,12 @@ La build a échoué. Corrigez les erreurs de la build et réexécutez-la.
 
 Après avoir corrigé l'erreur, le lancement en mode Release (`dotnet run -c Release`) n'affichait que le test sur 10 clients : le tableau des performances n'apparaissait pas.
 
-![Capture d'écran 2026-12-01 125700](https://hackmd.io/_uploads/S189ON2k7g.png)
+📷 *Capture d'écran : voir la [version illustrée sur HackMD](https://hackmd.io/lRXrknBBRoamcq6fpjhvzQ)*
 
 
 **Cause :** `Program.cs` ne contenait encore que la partie 1 (le test sur 10 clients). Le code de la partie 2 (les mesures de performance) n'avait pas été ajouté à la suite.
 
-![Capture d'écran 2026-12-01 125321](https://hackmd.io/_uploads/HyU9uV3kQx.png)
+📷 *Capture d'écran : voir la [version illustrée sur HackMD](https://hackmd.io/lRXrknBBRoamcq6fpjhvzQ)*
 
 
 **Solution :** j'ai remplacé le contenu de `Program.cs` par la version complète (partie 1 + partie 2), enregistré le fichier, puis relancé `dotnet run -c Release`. Le tableau des performances s'est ensuite affiché correctement (voir section 10).
@@ -556,6 +556,7 @@ Après avoir corrigé l'erreur, le lancement en mode Release (`dotnet run -c Rel
 - Coder ces algorithmes à la main permet de comprendre comment ils fonctionnent. En entreprise, il vaut mieux utiliser les méthodes natives, qui sont optimisées et testées.
 - Le choix de l'algorithme a plus d'impact sur les performances que la puissance de l'ordinateur : sur 10 000 clients, passer du tri à bulles à `Array.Sort` divise le temps par plus de 100.
 
+
 ---
 
-*Documentation rédigée par Deaa Rrudhani — Geneva Institute of Technology, classe E1A.* ↩️ [Retour au sommaire du dépôt](./README.md)
+*Documentation rédigée par Deaa Rrudhani — Geneva Institute of Technology, classe E1A.* · 📸 [Version illustrée](https://hackmd.io/lRXrknBBRoamcq6fpjhvzQ) · ↩️ [Sommaire du dépôt](./README.md)
